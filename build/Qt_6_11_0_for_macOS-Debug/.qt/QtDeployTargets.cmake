@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_PacketHeaderInspector_FILE /Users/ted4523/FirstProject/build/Qt_6_11_0_for_macOS-Debug/PacketHeaderInspector.app/Contents/MacOS/PacketHeaderInspector)
+set(__QT_DEPLOY_TARGET_PacketHeaderInspector_TYPE EXECUTABLE)
